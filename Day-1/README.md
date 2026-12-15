@@ -1,4 +1,4 @@
-# 🐍 Day 01 - Variables, Comments & Naming Conventions (PEP 8 Standards)
+# 🐍 Day-1 Variables, Comments & PEP 8 Standards
 
 <img width="2752" height="1492" alt="image" src="https://github.com/user-attachments/assets/b39a6520-dfcf-4d3d-bfa6-bfe1b21c8755" />
 

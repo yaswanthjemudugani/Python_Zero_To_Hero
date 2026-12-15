@@ -5,7 +5,7 @@
 
 ## 📚 Topics Covered
 
-During Day 01, I learned the fundamentals of Python programming, including:
+During **Day 01,** I learned the fundamentals of Python programming, including:
 
 - Declaring and assigning variables
 - Modifying variable values
@@ -30,7 +30,7 @@ During Day 01, I learned the fundamentals of Python programming, including:
 - Assigning multiple variables in one line
 - Understanding Python's dynamic typing
 
-Example concepts:
+### Example concepts:
 
 - String variables
 - Integer variables
@@ -63,14 +63,14 @@ to calculate the area of a circle.
 
 Learned the recommended naming conventions:
 
-# 1. Allowed Characters (a-z, A-Z, 0-9, and _)
-# 2. Avoid Leading Underscores (Except for Private/Internal Use in Classes)
-# 3. No Special Characters or Spaces (!, %, @, ?, ., etc.)
-# 4. Reserved Words (if, else, while, for, etc.)
-# 5. Case Sensitivity
-# 6. Use Descriptive Names and snake_case (Recommended)
-# 7. Don't Shadow Built-in Names
-# 8. Constants (Use ALL_CAPS)
+### 1. Allowed Characters (a-z, A-Z, 0-9, and _)
+### 2. Avoid Leading Underscores (Except for Private/Internal Use in Classes)
+### 3. No Special Characters or Spaces (!, %, @, ?, ., etc.)
+### 4. Reserved Words (if, else, while, for, etc.)
+### 5. Case Sensitivity
+### 6. Use Descriptive Names and snake_case (Recommended)
+### 7. Don't Shadow Built-in Names
+### 8. Constants (Use ALL_CAPS)
 
 ---
 

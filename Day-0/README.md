@@ -3,7 +3,7 @@
 
 ## 📖 Overview
 
-Welcome to **Day 01**
+Welcome to **Day 0**
 
 Today's session focuses on understanding **why Python is one of the most important programming languages**, especially in the fields of **Artificial Intelligence, Cloud Computing, and DevOps Automation**. We also covered the development environment setup required before writing Python programs.
 

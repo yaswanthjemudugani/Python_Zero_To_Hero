@@ -9,7 +9,7 @@ Each day contains notes, examples, exercises, and practice programs.
 
 | Day | Topic | Status |
 |-----|-------|--------|
-| Day 01 | [Introduction](Day-01/README.md) | ✅ |
+| Day 0 | [Introduction](Day-0/README.md) | ✅ |
 
 
 

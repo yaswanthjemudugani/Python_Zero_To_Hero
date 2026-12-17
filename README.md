@@ -26,10 +26,10 @@ The primary goal of this repository is to become proficient in Python and prepar
 
 | Day | Topic | Status |
 | :---: | :--- | :---: |
-| Day-0 | 📖 [Python Setup](Day-0/README.md) | ✅ |
-| Day-1 | 📝 [Python Variables & PEP 8 Standards](Day-1/README.md) | ✅ |
-| Day-2 | 🔢 [Python Built-in Data Types](Day-2/README.md) | ✅ |
-| Day-3 | ➕ Python Integer & String Operators | ⏳ |
+| Day-0 | 📖 [Python Pyharm GIT Setup](Day-0/README.md) | ✅ |
+| Day-1 | 📝 [Variables Comments PEP-8 Standards](Day-1/README.md) | ✅ |
+| Day-2 | 🔢 [Built-in DataTypes KeyOperators ](Day-2/README.md) | ✅ |
+| Day-3 | ➕ [Integers String UserInput](Day-3/README.md) | ✅ |
 | Day-4 | 🔤 Python String Methods & Operations | ⏳ |
 | Day-5 | 📋 Python List Basics & Methods | ⏳ |
 | Day-6 | 💻 PyCharm with GitHub Repository | ⏳ |

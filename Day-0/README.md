@@ -1,5 +1,5 @@
 
-# 🐍 Day 0 - Introduction to Python
+# 🐍 Day 0 - Introduction to Python 
 
 ## 📖 Overview
 

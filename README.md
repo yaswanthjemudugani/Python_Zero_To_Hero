@@ -28,7 +28,7 @@ The primary goal of this repository is to become proficient in Python and prepar
 | :---: | :--- | :---: |
 | Day-0 | 📖 [Python Setup](Day-0/README.md) | ✅ |
 | Day-1 | 📝 [Python Variables & PEP 8 Standards](Day-1/README.md) | ✅ |
-| Day-2 | 🔢 Python Built-in Data Types | ⏳ |
+| Day-2 | 🔢 [Python Built-in Data Types](Day-2/README.md) | ✅ |
 | Day-3 | ➕ Python Integer & String Operators | ⏳ |
 | Day-4 | 🔤 Python String Methods & Operations | ⏳ |
 | Day-5 | 📋 Python List Basics & Methods | ⏳ |

@@ -20,7 +20,7 @@ The primary goal of this repository is to become proficient in Python and prepar
 
 ---
 
-# 🗺️ Python Learning Roadmap
+# 🛣️ Python Learning Roadmap
 
 ## 📘 Phase 1 – Python Fundamentals
 

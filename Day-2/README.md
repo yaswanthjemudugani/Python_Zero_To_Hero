@@ -1,5 +1,8 @@
 # 🐍 Day 02 - Python Built-in Data Types & Key Operators
 
+<img width="2752" height="1502" alt="image" src="https://github.com/user-attachments/assets/b957d14e-eeb0-4f28-93ce-1a9b12f9904d" />
+
+
 ## 📚 Topics Covered
 
 During Day 02, I explored Python's built-in data types and learned how to work with basic operators.

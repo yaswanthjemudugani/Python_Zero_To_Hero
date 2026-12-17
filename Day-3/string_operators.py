@@ -1,5 +1,23 @@
+"""
+=============================================================
+Day 03 - Working with Strings
+=============================================================
+
+Objective:
+Learn how to create, display, and manipulate strings.
+
+Topics Covered:
+1. Creating Strings
+2. Single & Double Quotes
+3. Escape Characters
+4. Multi-line Strings
+5. New Line Character
+6. String Concatenation
+7. UTF-8 Characters (Emoji Support)
+"""
+
 # ==========================================================
-# Creating Strings
+# 1. Creating Strings
 # ==========================================================
 
 model_summary = "This AI model predicts stock trends."
@@ -8,50 +26,74 @@ prediction_message = "AI will revolutionize industries!"
 print(model_summary)
 print(prediction_message)
 
+print()
+
 # ==========================================================
-# Escape Characters
+# 2. Quotes Inside Strings
 # ==========================================================
 
-feedback = "Press the # button to continue."
-print(feedback)
+# Use the backslash (\) to escape special characters.
 
 message = "AI says, I'm here to assist you."
+
 print(message)
 
-print("\\ is used as the escape character in Python.")
+print()
 
 # ==========================================================
-# Multi-line Strings
+# 3. Multi-line Strings
 # ==========================================================
 
 ai_response = """
 Hello there!
-I'm an AI here to help.
+
+I'm an AI assistant.
+
 Feel free to ask me anything.
 """
 
 print(ai_response)
 
 # ==========================================================
-# New Line Character
+# 4. New Line Character
 # ==========================================================
 
-print("Welcome to AI Bot\nYour virtual assistant\nHere to assist with all things tech!")
+print(
+    "Welcome to AI Bot\n"
+    "Your virtual assistant\n"
+    "Here to assist with all things tech!"
+)
+
+print()
 
 # ==========================================================
-# String Concatenation
+# 5. Escape Character
+# ==========================================================
+
+print("\\ is used as the escape character in Python.")
+
+print()
+
+# ==========================================================
+# 6. String Concatenation
 # ==========================================================
 
 gen_ai_message = (
-    "Generative AI has revolutionized the way we create from text generation "
-    "to image synthesis. "
-    "It is like having a creative partner!"
+    "Generative AI has transformed how we create content. "
+    "From text generation to image synthesis, "
+    "AI acts as a creative partner."
 )
 
 print(gen_ai_message)
 
+print()
+
 # ==========================================================
-# UTF-8 Characters
+# 7. UTF-8 Characters
 # ==========================================================
 
+print("Python fully supports Unicode.")
+
 print("🚀")
+print("🤖")
+print("🐍")

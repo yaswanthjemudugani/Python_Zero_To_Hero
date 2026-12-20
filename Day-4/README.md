@@ -420,7 +420,7 @@ nohtyP
 
 | File | Description |
 |-|-|
-| 📄 [string_Methods.py](./string_Methods.py) | Practice examples covering Python built-in string methods |
+| 📄 [string_methods.py](./string_methods.py) | Practice examples covering Python built-in string methods |
 | 📄 [string_operations.py](./string_operations.py) | Practice examples covering indexing, slicing, concatenation, and repetition |
 
 ---

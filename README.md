@@ -8,18 +8,6 @@ The primary goal of this repository is to become proficient in Python and prepar
 
 ---
 
-## 🎯 Learning Objectives
-
-- 🐍 Learn Python from beginner to advanced
-- 💻 Write clean, readable, and maintainable code
-- 📖 Follow Python best practices and **PEP 8** standards
-- 🧠 Strengthen programming and problem-solving skills
-- 🌐 Build REST APIs using Flask/FastAPI
-- 📊 Learn data analysis using Pandas
-- 🤖 Build AI-powered applications using the OpenAI API
-
----
-
 # 🛣️ Python Learning Roadmap
 
 ## 📘 Phase 1 – Python Fundamentals
@@ -30,8 +18,8 @@ The primary goal of this repository is to become proficient in Python and prepar
 | Day-1 | 📝 [Variables Comments PEP-8 Standards](Day-1/README.md) | ✅ |
 | Day-2 | 🔢 [Built-in DataTypes KeyOperators ](Day-2/README.md) | ✅ |
 | Day-3 | ➕ [Integers String UserInput](Day-3/README.md) | ✅ |
-| Day-4 | 🔤 [Python String Methods & Operations](Day-4/README.md) | ✅ |
-| Day-5 | 📋 Python List Basics & Methods | ⏳ |
+| Day-4 | 🔤 [String Methods & Operations](Day-4/README.md) | ✅ |
+| Day-5 | 📋 [F-Strigs, List Basics & Operations](Day-5/README.md) | ✅ |
 | Day-6 | 💻 PyCharm with GitHub Repository | ⏳ |
 | Day-7 | ⚡ Python List Comprehensions | ⏳ |
 | Day-8 | 🔄 Python Tuple & Set Exercises | ⏳ |
@@ -66,44 +54,6 @@ The primary goal of this repository is to become proficient in Python and prepar
 | Day-30 | 🐼 Introduction to Pandas | ⏳ |
 | Day-31 | 📊 Data Management using Pandas | ⏳ |
 | Day-32 | 📈 Sorting, Grouping & Time Series in Pandas | ⏳ |
-
----
-
-# 📊 Progress
-
-- ✅ **Completed:** 2 Topics
-- ⏳ **In Progress:** Remaining Topics
-- 🎯 **Goal:** Master Python from Zero to Hero
-
----
-
-# 📂 Repository Structure
-
-```text
-Python_Zero_To_Hero/
-│
-├── Day-0/
-├── Day-1/
-├── Day-2/
-├── Day-3/
-│   ...
-├── Day-32/
-│
-└── README.md
-```
-
----
-
-## ⭐ What's Included?
-
-Each day's folder contains:
-
-- 📖 Learning Notes
-- 💻 Practice Programs
-- 📝 Exercises
-- 🎯 Key Takeaways
-- 📂 Source Code
-- ✅ Best Practices
 
 ---
 

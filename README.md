@@ -20,7 +20,7 @@ The primary goal of this repository is to become proficient in Python and prepar
 | Day-3 | ➕ [Integers String UserInput](Day-3/README.md) | ✅ |
 | Day-4 | 🔤 [String Methods & Operations](Day-4/README.md) | ✅ |
 | Day-5 | 📋 [F-Strigs, List Basics & Operations](Day-5/README.md) | ✅ |
-| Day-6 | 💻 PyCharm with GitHub Repository | ⏳ |
+| Day-6 | 💻 [PyCharm with GitHub Repository](Day-6/README.md)| ✅ |
 | Day-7 | ⚡ Python List Comprehensions | ⏳ |
 | Day-8 | 🔄 Python Tuple & Set Exercises | ⏳ |
 | Day-9 | 📚 Python Dictionary Exercises | ⏳ |

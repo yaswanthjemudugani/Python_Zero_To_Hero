@@ -154,6 +154,18 @@ matrix[1][2]
 
 ---
 
+# 9️⃣ Reversing & Sorting Lists
+
+Useful methods for organizing list data.
+
+| Method | Description |
+|--------|-------------|
+| `.reverse()` | Reverses the list in place |
+| `.sort()` | Sorts the list in ascending order |
+| `.sort(reverse=True)` | Sorts the list in descending order |
+
+---
+
 # 📂 Files
 
 | File | Description |

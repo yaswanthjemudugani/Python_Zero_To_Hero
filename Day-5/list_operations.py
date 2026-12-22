@@ -271,3 +271,96 @@ print("Using extend:")
 print(extend_example)
 
 
+# ==========================================================
+# Example 9:  List Slicing
+# ==========================================================
+
+"""
+Syntax:
+
+list[start : stop : step]
+
+start  -> Starting index
+stop   -> Ending position (excluded)
+step   -> Increment value
+"""
+
+numbers = [1, 2, 3, 4, 5]
+
+print("\nList Slicing Examples")
+
+# Elements from index 1 to 3
+
+print(numbers[1:4])
+
+# Every second element
+
+print(numbers[::2])
+
+# Elements from index 2 onwards
+
+print(numbers[2:5:1])
+
+# Alternate elements
+
+print(numbers[1:4:2])
+
+# Reverse the list
+
+print(numbers[::-1])
+
+# ==========================================================
+# Example 10: reverse()
+# ==========================================================
+
+"""
+reverse()
+
+Reverses the list IN PLACE.
+
+It modifies the original list.
+"""
+
+print("\nUsing reverse()")
+
+sequence = [1, 2, 3, 4]
+
+sequence.reverse()
+
+print(sequence)
+
+# ==========================================================
+# Example 11:  sort()
+# ==========================================================
+
+"""
+sort()
+
+Sorts the original list.
+
+Default:
+Ascending Order
+
+Use:
+reverse=True
+
+for Descending Order.
+"""
+
+numbers = [3, 1, 4, 1, 5]
+
+print("\nSorting in Ascending Order")
+
+numbers.sort()
+
+print(numbers)
+
+numbers = [3, 1, 4, 1, 5]
+
+print("\nSorting in Descending Order")
+
+numbers.sort(reverse=True)
+
+print(numbers)
+
+

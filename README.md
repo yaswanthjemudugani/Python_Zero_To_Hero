@@ -22,7 +22,7 @@ The primary goal of this repository is to become proficient in Python and prepar
 | Day-5 | 📋 [F-Strigs, List Basics & Operations](Day-5/README.md) | ✅ |
 | Day-6 | 💻 [PyCharm with GitHub Repository](Day-6/README.md)| ✅ |
 | Day-7 | ⚡ [List Iteratios & Comprehensions](Day-7/README.md) | ✅ |
-| Day-8 | 🔄 Python Tuple & Set Exercises | ⏳ |
+| Day-8 | 🔄 [Tuple & Set Exercises](Day-8/README.md)| ✅ |
 | Day-9 | 📚 Python Dictionary Exercises | ⏳ |
 | Day-10 | 🧩 Python Dictionary Comprehensions | ⏳ |
 | Day-11 | 🔀 Conditional & Iteration Statements | ⏳ |

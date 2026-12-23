@@ -1,4 +1,4 @@
-# 🐍 Day 07 - List Operations & List Comprehensions
+# 🐍 Day 07 - List Operations, Iteration, Copying, & List Comprehensions
 
 ![img.png](img.png)
 
@@ -79,7 +79,7 @@ Syntax:
 
 | File | Description |
 |------|-------------|
-| 📄 [list_iterations_comprehensions.py](list_iterations_comprehensions.py) | Covering list concatenation, iteration, copying, membership testing, and list comprehensions |
+| 📄 [list_iterations_comprehensions.py](list_iterations_comprehensions.py) | Covering list concatenation, iteration, copying, and list comprehensions |
 
 
 ---

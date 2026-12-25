@@ -155,9 +155,9 @@ This is considered a Python best practice.
 
 | File | Description |
 |------|-------------|
-| 📄 `if_else_conditions.py` | Practice examples covering `if`, `elif`, `else`, nested conditions, and decision making |
-| 📄 `iterations.py` | Practice examples covering `for` loops, filtering, and iterating through collections |
-| 📄 `for_loop_exercises.py` | Practice examples covering the `range()` function, number sequences, and repeated execution |
+| 📄 [if_else_conditions.py](./if_else_conditions.py) | Practice examples covering `if`, `elif`, `else`, nested conditions, and decision making |
+| 📄 [iterations.py](./iterations.py) | Practice examples covering `for` loops, filtering, and iterating through collections |
+| 📄 [for_loop_exercises.py](./for_loop_exercises.py) | Practice examples covering the `range()` function, number sequences, and repeated execution |
 
 ---
 

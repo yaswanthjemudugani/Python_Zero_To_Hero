@@ -15,17 +15,17 @@ The primary goal of this repository is to become proficient in Python and prepar
 | Day | Topic | Status |
 | :---: | :--- | :---: |
 | Day-0 | 📖 [Python Pyharm GIT Setup](Day-0/README.md) | ✅ |
-| Day-1 | 📝 [Variables Comments PEP-8 Standards](Day-1/README.md) | ✅ |
-| Day-2 | 🔢 [Built-in DataTypes KeyOperators ](Day-2/README.md) | ✅ |
-| Day-3 | ➕ [Integers String UserInput](Day-3/README.md) | ✅ |
+| Day-1 | 📝 [Variables & Comments & PEP-8 Standards](Day-1/README.md) | ✅ |
+| Day-2 | 🔢 [Built-in DataTypes & KeyOperators ](Day-2/README.md) | ✅ |
+| Day-3 | ➕ [Integers & String & UserInput](Day-3/README.md) | ✅ |
 | Day-4 | 🔤 [String Methods & Operations](Day-4/README.md) | ✅ |
-| Day-5 | 📋 [F-Strigs, List Basics & Operations](Day-5/README.md) | ✅ |
+| Day-5 | 📋 [F-Strigs & List Basics & Operations](Day-5/README.md) | ✅ |
 | Day-6 | 💻 [PyCharm with GitHub Repository](Day-6/README.md)| ✅ |
 | Day-7 | ⚡ [List Iteratios & Comprehensions](Day-7/README.md) | ✅ |
 | Day-8 | 🔄 [Tuple & Set Exercises](Day-8/README.md)| ✅ |
 | Day-9 | 📚 [Dictionary Exercises](Day-9/README.md)| ✅ |
 | Day-10 | 🧩 [Dictionary Comprehensions & Boolean & Logical](Day-10/README.md)|  ✅  |
-| Day-11 | 🔀 Conditional & Iteration Statements | ⏳ |
+| Day-11 | 🔀 [If Conditions & Iterations & For Loops](Day-11/README.md)| ✅ |
 | Day-12 | 🔁 While Loop & Function Introduction | ⏳ |
 | Day-13 | 🎯 Function Arguments & Return Statements | ⏳ |
 | Day-14 | ⚙️ Lambda Functions & Variable Scope | ⏳ |

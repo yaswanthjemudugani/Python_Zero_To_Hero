@@ -1,7 +1,6 @@
 # 🐍 Day 05 - String Formatting & List Basics
 
-<img width="2752" height="1495" alt="image" src="https://github.com/user-attachments/assets/7b5f8d35-3bb9-4971-8a03-fd6169cb3cd5" />
-
+![img.png](img.png)
 
 ## 📚 Topics Covered
 

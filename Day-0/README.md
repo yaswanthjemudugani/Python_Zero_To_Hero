@@ -1,16 +1,13 @@
 
 # 🐍 Day 0 - Introduction to Python 
 
+![img.png](img.png)
+
 ## 📖 Overview
 
 Welcome to **Day 0**
 
 Today's session focuses on understanding **why Python is one of the most important programming languages**, especially in the fields of **Artificial Intelligence, Cloud Computing, and DevOps Automation**. We also covered the development environment setup required before writing Python programs.
-
-
-## Architecture Diagram
-
-<img width="2752" height="1492" alt="image" src="https://github.com/user-attachments/assets/21b8c83c-53fd-4071-823a-e59dde152277" />
 
 ---
 

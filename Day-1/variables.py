@@ -1,128 +1,303 @@
-# Declaring Variable name
+"""
+=============================================================
+Day 1 - Variables, Comments & Naming Conventions (PEP 8)
+=============================================================
+
+Objective:
+Learn how to create variables, assign values, write comments,
+and follow Python naming conventions (PEP 8).
+
+Topics Covered:
+1. Variables
+2. Data Types
+3. Variable Reassignment
+4. Multiple Variable Assignment
+5. Comments
+6. Importing Modules
+7. Variable Naming (PEP 8)
+
+Expected Outcome:
+- Understand variables and data types.
+- Modify variable values.
+- Assign multiple variables.
+- Write meaningful comments.
+- Follow Python naming conventions.
+
+=============================================================
+"""
+
+# ==========================================================
+# Importing Modules
+# ==========================================================
+
+"""
+Python provides many built-in modules.
+
+The math module contains useful mathematical functions
+and constants like pi (π).
+"""
+
 import math
 
-name = "Rise n Shine" # Str Data Type
 
-# Assigning a numeric value to a variable
-age = 13 # Integer Data Type
+# ==========================================================
+# Example 1 : Creating Variables
+# ==========================================================
+
+"""
+A variable stores data in memory.
+
+Syntax:
+
+variable_name = value
+"""
+
+print("========== Example 1 ==========")
+
+company_name = "Rise n Shine"      # String
+student_age = 13                   # Integer
 
 print("Hello World")
-print("Before Modifying " + name)
-print(age)
+print("Company Name :", company_name)
+print("Student Age :", student_age)
 
-name = "Rns Tech"
+print()
 
-print("After Modifying " + name)
 
-# Assigning multiple variables in a single line
-temparature, user_age, a = 30, 20, 'A Value'
-
-# Printing variables to confirm assignment
-print(temparature, user_age, a)
-
-age, Name = 28, 'Alice'
-
-print(age, Name)
-print(name)
-
-# Comments
-
-# Calculate the area of a circle given the radius
-radius = 5
-area = 2 * radius * math.pi
-print(area)
+# ==========================================================
+# Example 2 : Modifying Variables
+# ==========================================================
 
 """
-radius = 5
-area = 2 * radius * math.pi
-print(area)
-
+Variables can be updated at any time.
+The latest assigned value replaces the previous one.
 """
 
-# BEST PRACTICES FOR WRITING COMMENTS
+print("========== Example 2 ==========")
 
-# 1. Be Clear and Concise
+print("Before Modification :", company_name)
 
-# Bad comment: Too vague, doesn't add value
-# increment
-# counter += 1
+company_name = "Rns Tech"
 
-# Good comment: Clearly explains the purpose
-# Increment the counter to track the number of iterations
-# counter += 1
+print("After Modification  :", company_name)
 
-# 2. Explain the "Why", Not Just the "What"
+print()
 
-# Bad comment: States the obvious
-# Set is_active to True
-# is_active = True
 
-# Good comment: Provides context on why the value is set
-# Activate the user account after email verification
+# ==========================================================
+# Example 3 : Multiple Variable Assignment
+# ==========================================================
+
+"""
+Python allows assigning multiple variables
+in a single line.
+"""
+
+print("========== Example 3 ==========")
+
+temperature, user_age, grade = 30, 20, "A"
+
+print("Temperature :", temperature)
+print("User Age    :", user_age)
+print("Grade       :", grade)
+
+print()
+
+
+# ==========================================================
+# Example 4 : Assigning New Values
+# ==========================================================
+
+"""
+Multiple variables can also be reassigned.
+"""
+
+print("========== Example 4 ==========")
+
+age, name = 28, "Alice"
+
+print("Age  :", age)
+print("Name :", name)
+
+print()
+
+
+# ==========================================================
+# Example 5 : Using the math Module
+# ==========================================================
+
+"""
+Calculate the circumference of a circle.
+
+Formula:
+Circumference = 2 × π × radius
+"""
+
+print("========== Example 5 ==========")
+
+radius = 5
+
+circumference = 2 * radius * math.pi
+
+print(f"Radius        : {radius}")
+print(f"Circumference : {circumference:.2f}")
+
+print()
+
+
+# ==========================================================
+# Example 6 : Writing Good Comments
+# ==========================================================
+
+"""
+Comments improve code readability.
+
+Good comments explain WHY the code exists,
+not simply WHAT the code does.
+"""
+
+# Activate the user's account after email verification.
 is_active = True
 
-# 3. Keep Comments Up-to-Date
+print("========== Example 6 ==========")
+print("User Active :", is_active)
 
-# 4. Avoid Obvious Comments
+print()
 
-# Bad comment: The code itself is self-explanatory
-# Assign 5 to x
-x = 5
 
-# Naming Conventions in Python (PEP 8)
+# ==========================================================
+# Example 7 : Variable Naming (PEP 8)
+# ==========================================================
 
-# -----------------------------
-# 1. Allowed Characters (a-z, A-Z, 0-9, and _)
-# -----------------------------
+"""
+PEP 8 is Python's official style guide.
 
-total_count = 100 # ✅ Valid: Uses letters and underscore
-_hidden_value = 42 # ✅ Valid: Leading underscore implies a "private" variable (not enforced)
+Use descriptive variable names
+written in snake_case.
+"""
 
-# 1s1t_place = 'Gold' # ❌ Invalid: Cannot start with a digit
+print("========== Example 7 ==========")
 
-# -----------------------------
-# 2. Avoid Leading Underscores (Except for Private/Internal Use in Classes)
-# -----------------------------
+total_count = 100          # Good
+_hidden_value = 42         # Internal-use convention
 
-# _variable: Often used as a convention to indicate "internal use" (not enforced)
+print(total_count)
+print(_hidden_value)
 
-# -----------------------------
-# 3. No Special Characters or Spaces (!, %, @, ?, ., etc.)
-# -----------------------------
+print()
 
-# user-name = 'Alice' # ❌ Invalid: Hyphens are not allowed
-# user name = 'Bob' # ❌ Invalid: Spaces are not allowed
 
-# -----------------------------
-# 4. Reserved Words (if, else, while, for, etc.)
-# -----------------------------
+# ==========================================================
+# Example 8 : Case Sensitivity
+# ==========================================================
 
-# if = 10 # ❌ Invalid: Cannot use Python keywords as variable names
+"""
+Python is case-sensitive.
 
-# -----------------------------
-# 5. Case Sensitivity
-# -----------------------------
+These are two different variables.
+"""
+
+print("========== Example 8 ==========")
 
 Max_value = 100
 max_value = 200
 
-# -----------------------------
-# 6. Use Descriptive Names and snake_case (Recommended)
-# -----------------------------
+print("Max_value =", Max_value)
+print("max_value =", max_value)
 
-max_value_of_person_weight = 99 # ✅ Descriptive and uses snake_case
-maxValue = 100 # ❌ Not recommended in Python (CamelCase is for class names)
+print()
 
-# -----------------------------
-# 7. Don't Shadow Built-in Names
-# -----------------------------
 
-list = [1, 2, 3] # ❌ Not recommended: Shadows the built-in list() function
+# ==========================================================
+# Example 9 : Descriptive Variable Names
+# ==========================================================
 
-# -----------------------------
-# 8. Constants (Use ALL_CAPS)
-# -----------------------------
+"""
+Choose meaningful variable names
+that clearly describe their purpose.
+"""
+
+print("========== Example 9 ==========")
+
+max_person_weight = 99
+
+print("Maximum Allowed Weight :", max_person_weight)
+
+print()
+
+
+# ==========================================================
+# Example 10 : Constants
+# ==========================================================
+
+"""
+Constants are written using ALL_CAPS.
+
+Python doesn't enforce constants,
+but ALL_CAPS is the standard convention.
+"""
+
+print("========== Example 10 ==========")
 
 PI = 3.1416
 DAYS_IN_YEAR = 365
 MAX_CONNECTIONS = 10
+
+print("PI              :", PI)
+print("Days in Year    :", DAYS_IN_YEAR)
+print("Max Connections :", MAX_CONNECTIONS)
+
+print()
+
+
+# ==========================================================
+# Example 11 : Avoid Shadowing Built-in Functions
+# ==========================================================
+
+"""
+Avoid using names like:
+
+list
+dict
+str
+int
+set
+
+These are built-in Python functions.
+
+Bad Example:
+list = [1, 2, 3]
+
+Good Example:
+student_list = [1, 2, 3]
+"""
+
+print("========== Example 11 ==========")
+
+student_list = [1, 2, 3]
+
+print(student_list)
+
+print()
+
+
+# ==========================================================
+# Summary
+# ==========================================================
+
+"""
+Key Points:
+
+✔ Variables store data.
+✔ Variables can be modified.
+✔ Python supports multiple assignment.
+✔ Import modules using the import keyword.
+✔ Use meaningful variable names.
+✔ Follow PEP 8 naming conventions.
+✔ Write comments that explain WHY.
+✔ Use ALL_CAPS for constants.
+✔ Avoid using Python built-in names as variables.
+✔ Python is case-sensitive.
+"""
+
+print("🎉 Day 1 - Variables Practice Completed!")

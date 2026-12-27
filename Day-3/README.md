@@ -1,7 +1,6 @@
 # 🐍 Day 03 - Arithmetic Operators, Strings & User Input 
 
-<img width="2752" height="1495" alt="image" src="https://github.com/user-attachments/assets/e3ba4073-0f30-4056-a254-ba6fe7e5e861" />
-
+![img.png](img.png)
 
 ## 📚 Topics Covered
 

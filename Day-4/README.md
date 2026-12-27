@@ -1,7 +1,6 @@
 # 🐍 Day 04 - Python String Methods & String Operations
 
-<img width="2752" height="1487" alt="image" src="https://github.com/user-attachments/assets/d0ab5532-b724-4c24-a095-d73b38ec7d44" />
-
+![img.png](img.png)
 
 ## 📚 Overview
 

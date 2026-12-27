@@ -26,7 +26,7 @@ The primary goal of this repository is to become proficient in Python and prepar
 | Day-9 | 📚 [Dictionary Exercises](Day-9/README.md)| ✅ |
 | Day-10 | 🧩 [Dictionary Comprehensions & Boolean & Logical](Day-10/README.md)|  ✅  |
 | Day-11 | 🔀 [If Conditions & Iterations & For Loops](Day-11/README.md)| ✅ |
-| Day-12 | 🔁 While Loop & Function Introduction | ⏳ |
+| Day-12 | 🔁 [While Loops & Function Introduction](Day-12/README.md)| ✅ |
 | Day-13 | 🎯 Function Arguments & Return Statements | ⏳ |
 | Day-14 | ⚙️ Lambda Functions & Variable Scope | ⏳ |
 | Day-15 | 📄 File Operations (TXT & CSV) | ⏳ |

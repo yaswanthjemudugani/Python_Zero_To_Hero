@@ -75,7 +75,7 @@ print("\n========== Creating Dictionary ==========")
 
 day_wise_tokens = {}
 
-with open("./model_logs.csv", mode="r", newline="", encoding="utf-8") as file:
+with open("./config/model_logs.csv", mode="r", newline="", encoding="utf-8") as file:
 
     csv_reader = csv.reader(file)
 
@@ -103,7 +103,7 @@ using dictionary comprehension.
 
 print("\n========== Dictionary Comprehension ==========")
 
-with open("./model_logs.csv", mode="r", newline="", encoding="utf-8") as file:
+with open("./config/model_logs.csv", mode="r", newline="", encoding="utf-8") as file:
 
     csv_reader = csv.reader(file)
 
@@ -156,7 +156,7 @@ formatted output.
 
 print("\n========== Formatted Output ==========")
 
-with open("./model_logs.csv", mode="r", newline="", encoding="utf-8") as file:
+with open("./config/model_logs.csv", mode="r", newline="", encoding="utf-8") as file:
 
     csv_reader = csv.reader(file)
 

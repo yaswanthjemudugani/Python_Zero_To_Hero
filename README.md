@@ -29,7 +29,7 @@ The primary goal of this repository is to become proficient in Python and prepar
 | Day-12 | 🔁 [While Loops & Function Introduction](Day-12/README.md)| ✅ |
 | Day-13 | 🎯 [Function Arguments & Return Statements](Day-13/README.md)| ✅ |
 | Day-14 | ⚙️ [Lambda Functions & Variable Scope](Day-14/README.md) | ✅ |
-| Day-15 | 📄 File Operations (TXT & CSV) | ⏳ |
+| Day-15 | 📄 [File Operations (TXT & CSV)](Day-15/README.md)|✅|
 | Day-16 | 📂 File Operations (CSV & JSON) | ⏳ |
 | Day-17 | 🚨 Exception Handling | ⏳ |
 

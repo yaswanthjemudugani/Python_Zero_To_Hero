@@ -73,6 +73,7 @@ Practiced:
 | 📄 [file_operations.py](./file_operations.py) | Reading, writing, appending, file modes, `tell()`, `seek()`, `splitlines()`, and context managers. |
 | 📄 [csv_file_operations.py](./csv_file_operations.py) | Reading CSV files, skipping headers, processing rows, dictionary comprehensions, and finding maximum values. |
 | 📄 [configuration.txt](./config/configuration.txt) | Sample configuration file used for practicing text file operations. |
+| 📄 [model_logs.csv](config/model_logs.csv) | Sample configuration file used for practicing csv file operations. |
 
 ---
 
